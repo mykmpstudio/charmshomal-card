@@ -1,0 +1,150 @@
+/* ==========================================================================
+   CHARM SHOMAL — Official Brand Emerald & Honey Oak Design Tokens (v9)
+   Brand Emerald sampled directly from official logo card (#01573A / #00593B)
+   Display Headings: DoranFaNum (Bold / ExtraBold)
+   UI & Body: IRANYekanXFaNum (Regular / Bold / Black)
+   ========================================================================== */
+
+@font-face {
+  font-family: 'DoranDisplay';
+  src: url('../fonts/DoranFaNum-Bold.ttf') format('truetype');
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'DoranDisplay';
+  src: url('../fonts/DoranFaNum-ExtraBold.ttf') format('truetype');
+  font-weight: 800 900;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'IRANYekanX';
+  src: url('../fonts/IRANYekanXFaNum-Regular.ttf') format('truetype');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'IRANYekanX';
+  src: url('../fonts/IRANYekanXFaNum-Bold.ttf') format('truetype');
+  font-weight: 600 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'IRANYekanX';
+  src: url('../fonts/IRANYekanXFaNum-Black.ttf') format('truetype');
+  font-weight: 800 900;
+  font-style: normal;
+  font-display: swap;
+}
+
+:root {
+  /* Official Charm Shomal Brand Emerald Palette (Luminous & Vivid) */
+  --emerald-950: #00472F;
+  --emerald-900: #01573A;
+  --emerald-800: #036947;
+  --emerald-700: #0D7E58;
+  --emerald-500: #269168;
+  --emerald-300: #6BB48A;
+  --emerald-200: #A4D7B6;
+
+  /* Natural Illuminated Honey Oak Wood & Champagne Gold */
+  --oak-700: #8D5C2B;
+  --oak-500: #D1A366;
+  --oak-400: #E3BC82;
+  --oak-300: #F4DDB3;
+  --oak-200: #FBF0D9;
+
+  /* Saddle Cognac Leather */
+  --leather-900: #260E04;
+  --leather-700: #6B381B;
+
+  /* Crisp Warm Ivory */
+  --ivory-50:  #FDFBF7;
+  --ivory-100: #F7F2E8;
+
+  /* Typography */
+  --font-display: 'DoranDisplay', 'IRANYekanX', Tahoma, sans-serif;
+  --font-sans: 'IRANYekanX', -apple-system, BlinkMacSystemFont, 'Segoe UI', Tahoma, sans-serif;
+  --font-latin: -apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Segoe UI', Roboto, sans-serif;
+  --ease-luxury: cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-spring: cubic-bezier(0.34, 1.32, 0.64, 1);
+}
+
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  font-size: 16px;
+}
+
+body {
+  margin: 0;
+  font-family: var(--font-sans);
+  direction: rtl;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  overflow-x: hidden;
+  touch-action: manipulation;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button {
+  font-family: inherit;
+  cursor: pointer;
+}
+
+.ltr {
+  direction: ltr;
+  unicode-bidi: isolate;
+  white-space: nowrap;
+  display: inline-block;
+  font-family: var(--font-latin);
+}
+
+/* Copy / Share Toast (Bright Brand Emerald Glass) */
+.cs-toast {
+  position: fixed;
+  bottom: 24px;
+  left: 50%;
+  transform: translate3d(-50%, 20px, 0);
+  z-index: 10000;
+  background: rgba(1, 87, 58, 0.96);
+  color: var(--ivory-50);
+  border: 1px solid rgba(244, 221, 179, 0.62);
+  padding: 12px 20px;
+  border-radius: 999px;
+  font-size: 0.88rem;
+  font-weight: 700;
+  box-shadow: 0 18px 40px rgba(0, 42, 27, 0.52), inset 0 1px 0 rgba(255, 255, 255, 0.32);
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.24s ease, transform 0.28s var(--ease-luxury);
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  white-space: nowrap;
+}
+
+.cs-toast.show {
+  opacity: 1;
+  transform: translate3d(-50%, 0, 0);
+}
