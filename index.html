@@ -1,0 +1,2111 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>شرکت صنایع دستدوز چرم شمال ایرانیان | تولیدکننده انواع محصولات چرم طبیعی</title>
+  <meta name="description" content="شرکت صنایع دستدوز چرم شمال ایرانیان — تولیدکننده انواع محصولات چرم طبیعی خاص در رنگ‌ها و طرح‌های متنوع، فروش عمده و جزئی چرم طبیعی و ابزارآلات دوخت. شعب بابل و رویال مال بابلسر." />
+  <meta name="theme-color" content="#01573A" />
+  <meta property="og:title" content="شرکت صنایع دستدوز چرم شمال ایرانیان" />
+  <meta property="og:description" content="تولیدکننده انواع محصولات چرم طبیعی دست‌دوز در طرح‌ها و رنگ‌های متنوع | دارنده مهر اصالت یونسکو | شعب بابل و رویال مال بابلسر" />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://card.charmshomal.ir" />
+  <link rel="icon" type="image/png" href="assets/images/logo-mark.png" />
+  <link rel="stylesheet" href="assets/css/tokens.css?v=12" />
+  <style>
+    body {
+      min-height: 100svh;
+      background-color: #01573A;
+      color: var(--ivory-50);
+      display: flex;
+      justify-content: center;
+      padding: max(14px, env(safe-area-inset-top)) 14px max(34px, env(safe-area-inset-bottom));
+      position: relative;
+      overflow-x: hidden;
+    }
+
+    body.modal-open { overflow: hidden; }
+
+    /* ========================================================================
+       1. EMBOSSED BRAND-EMERALD CROCODILE LEATHER OPENING SPLASH (~0.92s)
+       ======================================================================== */
+    .brand-splash {
+      position: fixed;
+      inset: 0;
+      z-index: 9999;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 16px;
+      background:
+        radial-gradient(circle at 50% 42%, rgba(20, 140, 96, 0.56) 0%, rgba(1, 87, 58, 0.72) 64%, rgba(0, 62, 41, 0.84) 100%),
+        url('assets/images/emerald-croc.jpg') center/cover no-repeat;
+      transition: opacity 0.52s cubic-bezier(0.4, 0, 0.2, 1), visibility 0.52s ease;
+    }
+
+    .brand-splash.is-leaving { opacity: 0; visibility: hidden; pointer-events: none; }
+    .brand-splash.is-gone    { display: none; }
+
+    .stamp-stage {
+      position: relative;
+      display: grid;
+      place-items: center;
+    }
+
+    .heat-ring {
+      position: absolute;
+      width: 120px;
+      height: 120px;
+      border-radius: 50%;
+      border: 2px solid rgba(251, 240, 217, 0.86);
+      opacity: 0;
+      transform: scale(0.5);
+      will-change: transform, opacity;
+      animation: heatPulse 0.85s cubic-bezier(0.16, 1, 0.3, 1) 0.16s forwards;
+    }
+
+    @keyframes heatPulse {
+      0%   { opacity: 0; transform: scale(0.5); }
+      30%  { opacity: 0.92; }
+      100% { opacity: 0; transform: scale(2.15); }
+    }
+
+    .splash-logo {
+      height: 76px;
+      width: auto;
+      position: relative;
+      z-index: 2;
+      filter: brightness(0) invert(1) drop-shadow(0 8px 24px rgba(0, 36, 22, 0.55));
+      will-change: transform, opacity;
+      animation: stampPress 0.62s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+    }
+
+    @keyframes stampPress {
+      0%   { opacity: 0; transform: scale(1.24) translateY(-10px); }
+      55%  { opacity: 1; transform: scale(0.95) translateY(2px); }
+      100% { opacity: 1; transform: scale(1) translateY(0); }
+    }
+
+    .splash-line {
+      width: 156px;
+      height: 2px;
+      border-radius: 99px;
+      background: linear-gradient(90deg, transparent, #F4DDB3, transparent);
+      transform: scaleX(0);
+      will-change: transform;
+      animation: lineExpand 0.55s cubic-bezier(0.22, 1, 0.36, 1) 0.22s forwards;
+    }
+
+    @keyframes lineExpand { to { transform: scaleX(1); } }
+
+    .splash-caption {
+      font-family: var(--font-display);
+      font-size: 1.02rem;
+      font-weight: 700;
+      color: var(--oak-200);
+      opacity: 0;
+      transform: translate3d(0, 6px, 0);
+      text-shadow: 0 2px 12px rgba(0, 32, 20, 0.6);
+      animation: splashTextIn 0.45s ease 0.3s forwards;
+    }
+
+    @keyframes splashTextIn {
+      to { opacity: 0.98; transform: translate3d(0, 0, 0); }
+    }
+
+    /* ========================================================================
+       2. FULL-CLARITY AUTO-CYCLING 4-PATTERN BRAND-EMERALD LEATHER BACKDROP
+       Crocodile Scales -> Ostrich Quills -> Pebbled Cowhide -> Gold Saddle-Stitch
+       100% vivid tactile leather grain in exact Brand Emerald (#01573A - #14865E)!
+       ======================================================================== */
+    .leather-cinema {
+      position: fixed;
+      inset: 0;
+      z-index: 0;
+      overflow: hidden;
+      pointer-events: none;
+      background-color: #01573A;
+      transform: translateZ(0);
+    }
+
+    .cinema-slide {
+      position: absolute;
+      inset: 0;
+      opacity: 0;
+      transition: opacity 1.7s cubic-bezier(0.4, 0, 0.2, 1);
+      will-change: opacity;
+    }
+
+    .cinema-slide img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center;
+      display: block;
+    }
+
+    /* FULL 100% CLARITY so every crocodile scale, ostrich quill & stitch pops! */
+    .cinema-slide.is-active {
+      opacity: 1;
+    }
+
+    /* Whisper-light sunlit sheen ONLY — preserves 100% crisp leather texture! */
+    .leather-cinema::after {
+      content: '';
+      position: absolute;
+      inset: 0;
+      z-index: 2;
+      background:
+        radial-gradient(ellipse at 50% 12%, rgba(255, 250, 236, 0.1) 0%, rgba(1, 87, 58, 0.08) 56%, rgba(0, 52, 34, 0.32) 100%),
+        linear-gradient(180deg, rgba(1, 87, 58, 0.14) 0%, rgba(1, 87, 58, 0.05) 48%, rgba(0, 56, 37, 0.28) 100%);
+    }
+
+    /* Soft Luminous Champagne-Gold Motes ABOVE cards (Zero GPU blur lag!) */
+    .gold-motes {
+      position: fixed;
+      inset: 0;
+      z-index: 6;
+      pointer-events: none;
+      overflow: hidden;
+    }
+
+    .mote {
+      position: absolute;
+      width: var(--s, 4px);
+      height: var(--s, 4px);
+      border-radius: 50%;
+      left: var(--x, 50%);
+      bottom: -14px;
+      background: radial-gradient(circle, #FFF8E3 0%, rgba(244, 221, 179, 0.56) 55%, transparent 75%);
+      opacity: 0;
+      will-change: transform, opacity;
+      animation: moteFloat var(--dur, 11s) linear var(--del, 0s) infinite;
+    }
+
+    @keyframes moteFloat {
+      0%   { transform: translate3d(0, 0, 0) scale(0.7); opacity: 0; }
+      15%  { opacity: var(--o, 0.55); }
+      85%  { opacity: var(--o, 0.45); }
+      100% { transform: translate3d(var(--dx, 14px), -105vh, 0) scale(1.05); opacity: 0; }
+    }
+
+    /* Main Column */
+    .sheet {
+      width: 100%;
+      max-width: 460px;
+      position: relative;
+      z-index: 3;
+      display: flex;
+      flex-direction: column;
+      gap: 15px;
+    }
+
+    /* Choreographed Entrance (GPU transform + opacity ONLY) */
+    .stagger {
+      opacity: 0;
+      transform: translate3d(0, 16px, 0);
+      transition:
+        opacity 0.58s cubic-bezier(0.16, 1, 0.3, 1),
+        transform 0.58s cubic-bezier(0.16, 1, 0.3, 1);
+      transition-delay: var(--d, 0ms);
+    }
+
+    body.page-ready .stagger {
+      opacity: 1;
+      transform: translate3d(0, 0, 0);
+    }
+
+    /* ========================================================================
+       3. TACTILE BROWN LEATHER & HONEY-OAK PANEL SYSTEM (Over Bright Emerald BG!)
+       Distinct natural brown leathers + oak wood across every section — 120fps!
+       ======================================================================== */
+    .leather-panel {
+      position: relative;
+      overflow: hidden;
+      border: 1.5px solid rgba(235, 198, 142, 0.56);
+      box-shadow:
+        0 24px 48px -16px rgba(0, 28, 18, 0.72),
+        0 4px 14px -4px rgba(18, 8, 2, 0.5),
+        inset 0 1.5px 1px rgba(255, 244, 222, 0.5),
+        inset 0 -2px 6px rgba(20, 8, 2, 0.56);
+      contain: layout paint style;
+      transform: translateZ(0);
+      transition: transform 0.2s var(--ease-luxury), border-color 0.2s ease;
+    }
+
+    /* Fine Hand-Saddle Stitched Inner Perimeter on Every Leather Panel */
+    .leather-panel::after {
+      content: '';
+      position: absolute;
+      inset: 6px;
+      border-radius: 18px;
+      border: 1.1px dashed rgba(251, 236, 206, 0.42);
+      pointer-events: none;
+      z-index: 2;
+    }
+
+    /* Varied Authentic Natural Brown Leathers across Sections */
+    .grain-ostrich {
+      background:
+        linear-gradient(148deg, rgba(64, 30, 12, 0.34) 0%, rgba(44, 19, 7, 0.5) 58%, rgba(30, 12, 4, 0.62) 100%),
+        url('assets/images/brown-ostrich.jpg') center/cover no-repeat;
+    }
+
+    .grain-pebble {
+      background:
+        linear-gradient(155deg, rgba(44, 21, 10, 0.34) 0%, rgba(30, 13, 6, 0.52) 58%, rgba(22, 9, 4, 0.64) 100%),
+        url('assets/images/brown-pebble-dark.jpg') center/cover no-repeat;
+    }
+
+    .grain-croc {
+      background:
+        linear-gradient(155deg, rgba(62, 26, 10, 0.34) 0%, rgba(42, 16, 6, 0.52) 58%, rgba(28, 10, 4, 0.64) 100%),
+        url('assets/images/brown-croc.jpg') center/cover no-repeat;
+    }
+
+    .grain-stitch {
+      background:
+        linear-gradient(155deg, rgba(50, 24, 10, 0.32) 0%, rgba(34, 15, 6, 0.48) 58%, rgba(24, 10, 4, 0.62) 100%),
+        url('assets/images/brown-stitch-dark.jpg') center/cover no-repeat;
+    }
+
+    /* Sculpted Honey-Oak Wood Top Trim Cap on Major Brown Leather Panels */
+    .oak-cap::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: 18px;
+      right: 18px;
+      height: 5.5px;
+      border-radius: 0 0 7px 7px;
+      background:
+        linear-gradient(90deg, rgba(255, 246, 224, 0.22), rgba(255, 248, 232, 0.72), rgba(255, 246, 224, 0.22)),
+        url('assets/images/oak-wood.jpg') center/cover no-repeat;
+      background-blend-mode: overlay;
+      box-shadow: 0 2px 6px rgba(24, 10, 3, 0.48);
+      opacity: 0.98;
+      pointer-events: none;
+      z-index: 4;
+    }
+
+    /* Micro Sculpted Brass Rivets */
+    .rivet {
+      position: absolute;
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+      background: radial-gradient(circle at 32% 30%, #FFF9E6 0%, #DFB371 52%, #7D501E 100%);
+      box-shadow: 0 1px 2px rgba(24, 10, 2, 0.68), inset 0 0.5px 0.5px rgba(255, 255, 255, 0.88);
+      z-index: 5;
+      pointer-events: none;
+    }
+
+    .rivet.tr { top: 13px; right: 13px; }
+    .rivet.tl { top: 13px; left: 13px; }
+    .rivet.br { bottom: 13px; right: 13px; }
+    .rivet.bl { bottom: 13px; left: 13px; }
+
+    .panel-rivet {
+      width: 6px;
+      height: 6px;
+      opacity: 0.9;
+    }
+
+    .panel-rivet.tr { top: 10px; right: 10px; }
+    .panel-rivet.tl { top: 10px; left: 10px; }
+    .panel-rivet.br { bottom: 10px; right: 10px; }
+    .panel-rivet.bl { bottom: 10px; left: 10px; }
+
+    .touch-fx { -webkit-tap-highlight-color: transparent; }
+    .touch-fx.is-pressed { transform: scale(0.968) !important; }
+
+    /* ========================================================================
+       4. 3D 180° FLIPPABLE HONEY-OAK & HOT-STAMPED LEATHER PLAQUE
+       Front: Sunlit Cognac Full-Grain Leather + 4 Brass Rivets + Hot-Stamped Logo
+       Back:  Embossed Brand-Emerald Crocodile Leather + Paw Logo + "چرم شمال" + QR
+       ======================================================================== */
+    .plaque-scene { perspective: 1100px; }
+
+    .plaque-flipper {
+      position: relative;
+      width: 100%;
+      transform-style: preserve-3d;
+      transition: transform 0.78s cubic-bezier(0.22, 1, 0.36, 1);
+      will-change: transform;
+    }
+
+    .plaque-flipper.is-flipped { transform: rotateY(180deg); }
+
+    .plaque-face {
+      backface-visibility: hidden;
+      -webkit-backface-visibility: hidden;
+      border-radius: 26px;
+      padding: 6px;
+      background:
+        linear-gradient(180deg, rgba(255, 246, 226, 0.46) 0%, rgba(120, 74, 28, 0.16) 100%),
+        url('assets/images/oak-wood.jpg') center/cover no-repeat;
+      box-shadow:
+        0 22px 46px -16px rgba(0, 34, 22, 0.65),
+        0 3px 8px rgba(0, 34, 22, 0.36),
+        inset 0 1.5px 1px rgba(255, 250, 238, 0.8),
+        inset 0 -1.5px 2px rgba(72, 42, 14, 0.45);
+    }
+
+    .plaque-back-face {
+      position: absolute;
+      inset: 0;
+      transform: rotateY(180deg);
+    }
+
+    .leather-front {
+      position: relative;
+      border-radius: 20px;
+      padding: 20px 16px 18px;
+      text-align: center;
+      overflow: hidden;
+      background:
+        radial-gradient(ellipse at 50% 42%, rgba(255, 240, 210, 0.36) 0%, rgba(92, 48, 20, 0.22) 100%),
+        url('assets/images/leather-plaque.jpg') center/cover no-repeat;
+      box-shadow:
+        inset 0 2px 8px rgba(42, 18, 6, 0.42),
+        inset 0 -1px 2px rgba(255, 238, 206, 0.42);
+      user-select: none;
+    }
+
+    .leather-front::before,
+    .leather-back::before {
+      content: '';
+      position: absolute;
+      inset: 7px;
+      border-radius: 14px;
+      border: 1.5px dashed rgba(255, 242, 216, 0.66);
+      box-shadow: 0 1px 1px rgba(18, 36, 24, 0.36);
+      pointer-events: none;
+      z-index: 2;
+    }
+
+    .flip-trigger {
+      position: absolute;
+      top: 13px;
+      left: 25px;
+      z-index: 6;
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      padding: 5px 10px;
+      border-radius: 999px;
+      border: 1px solid rgba(46, 20, 8, 0.34);
+      background: linear-gradient(135deg, rgba(255, 244, 218, 0.74), rgba(214, 158, 92, 0.58));
+      color: #240D04;
+      font-size: 0.72rem;
+      font-weight: 800;
+      box-shadow: 0 2px 6px rgba(34, 14, 4, 0.2), inset 0 1px 0 rgba(255, 252, 242, 0.78);
+      transition: transform 0.2s var(--ease-luxury), background 0.2s ease;
+      -webkit-tap-highlight-color: transparent;
+    }
+
+    .flip-trigger:active,
+    .flip-trigger.is-pressed {
+      transform: scale(0.92);
+      background: rgba(255, 248, 228, 0.92);
+    }
+
+    .leather-sheen {
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(
+        112deg,
+        transparent 24%,
+        rgba(255, 244, 220, 0.2) 48%,
+        rgba(255, 250, 236, 0.32) 52%,
+        transparent 74%
+      );
+      transform: translate3d(-120%, 0, 0);
+      animation: plaqueSheen 6.8s cubic-bezier(0.4, 0, 0.2, 1) infinite;
+      pointer-events: none;
+      z-index: 3;
+      will-change: transform;
+    }
+
+    @keyframes plaqueSheen {
+      0%, 58% { transform: translate3d(-120%, 0, 0); }
+      100%    { transform: translate3d(130%, 0, 0); }
+    }
+
+    .stamped-logo-wrap {
+      position: relative;
+      z-index: 4;
+      display: inline-flex;
+      justify-content: center;
+      margin: 10px auto 8px;
+    }
+
+    .stamped-logo {
+      height: 74px;
+      max-width: 84%;
+      width: auto;
+      object-fit: contain;
+      mix-blend-mode: multiply;
+      opacity: 0.92;
+      filter:
+        brightness(0.42)
+        contrast(1.42)
+        drop-shadow(0 1.6px 0 rgba(255, 236, 202, 0.65))
+        drop-shadow(0 -1px 1px rgba(24, 9, 2, 0.68));
+    }
+
+    .plaque-title {
+      position: relative;
+      z-index: 4;
+      margin: 0 0 4px;
+      font-family: var(--font-display);
+      font-size: clamp(1.16rem, 4.7vw, 1.36rem);
+      font-weight: 800;
+      color: #210B03;
+      text-shadow:
+        0 1.2px 0 rgba(255, 238, 206, 0.68),
+        0 -0.8px 0.8px rgba(20, 8, 2, 0.35);
+      line-height: 1.32;
+    }
+
+    .plaque-sub {
+      position: relative;
+      z-index: 4;
+      margin: 0;
+      font-size: 0.84rem;
+      font-weight: 800;
+      color: #2E1306;
+      text-shadow: 0 1px 0 rgba(255, 240, 212, 0.62);
+    }
+
+    /* Back Face: Minimal Embossed Emerald Crocodile Card (ONLY Logo + Phone + Website) */
+    .leather-back {
+      position: relative;
+      height: 100%;
+      border-radius: 20px;
+      padding: 18px 16px;
+      overflow: hidden;
+      background:
+        linear-gradient(150deg, rgba(8, 118, 80, 0.54) 0%, rgba(1, 74, 49, 0.7) 60%, rgba(0, 54, 36, 0.8) 100%),
+        url('assets/images/emerald-croc.jpg') center/cover no-repeat;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 9px;
+      text-align: center;
+    }
+
+    .flip-back-btn {
+      position: absolute;
+      top: 13px;
+      left: 25px;
+      z-index: 6;
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      padding: 5px 10px;
+      border-radius: 999px;
+      border: 1px solid rgba(255, 246, 228, 0.48);
+      background: rgba(0, 54, 36, 0.78);
+      color: var(--oak-200);
+      font-size: 0.72rem;
+      font-weight: 800;
+      white-space: nowrap;
+      transition: transform 0.18s ease, background 0.18s ease;
+    }
+
+    .flip-back-btn.is-pressed { transform: scale(0.93); }
+
+    .back-logo-center {
+      position: relative;
+      z-index: 4;
+      height: 70px;
+      width: auto;
+      object-fit: contain;
+      filter: drop-shadow(0 4px 12px rgba(0, 32, 20, 0.55));
+    }
+
+    .back-divider {
+      position: relative;
+      z-index: 4;
+      width: 96px;
+      height: 1px;
+      background: linear-gradient(90deg, transparent, rgba(244, 221, 179, 0.72), transparent);
+    }
+
+    .back-links-col {
+      position: relative;
+      z-index: 4;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 5px;
+    }
+
+    .back-contact-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      color: #FFFFFF;
+      font-size: 0.96rem;
+      font-weight: 700;
+      letter-spacing: 0.03em;
+      text-shadow: 0 2px 8px rgba(0, 32, 20, 0.6);
+      transition: opacity 0.18s ease;
+    }
+
+    .back-site-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      color: var(--oak-200);
+      font-size: 0.88rem;
+      font-weight: 700;
+      letter-spacing: 0.04em;
+      text-shadow: 0 2px 8px rgba(0, 32, 20, 0.55);
+      transition: opacity 0.18s ease;
+    }
+
+    .back-contact-link:active,
+    .back-site-link:active { opacity: 0.78; }
+
+    /* ========================================================================
+       5. PRIORITY ACTION BUTTONS (Stitched Tan Leather + Stitched Ostrich Emerald!)
+       ======================================================================== */
+    .actions-stack {
+      display: flex;
+      flex-direction: column;
+      gap: 11px;
+    }
+
+    .action-btn {
+      position: relative;
+      overflow: hidden;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 14px;
+      padding: 15px 18px;
+      border-radius: 21px;
+      min-height: 76px;
+      text-decoration: none;
+      transition: transform 0.2s var(--ease-luxury), box-shadow 0.2s ease;
+    }
+
+    /* Priority #1: Carved Natural Honey-Oak Wood Plate + Saddle-Stitch Rim */
+    .action-btn.primary {
+      background:
+        linear-gradient(135deg, rgba(255, 242, 212, 0.72) 0%, rgba(226, 180, 114, 0.68) 52%, rgba(186, 128, 64, 0.76) 100%),
+        url('assets/images/oak-wood.jpg') center/cover no-repeat;
+      border: 1.5px solid rgba(255, 250, 238, 0.78);
+      color: #1E0E04;
+      box-shadow:
+        0 20px 36px -14px rgba(0, 32, 20, 0.68),
+        inset 0 2px 1px rgba(255, 255, 255, 0.84),
+        inset 0 -2px 4px rgba(92, 52, 16, 0.28);
+    }
+
+    .action-btn.primary::after {
+      content: '';
+      position: absolute;
+      inset: 5px;
+      border-radius: 16px;
+      border: 1.2px dashed rgba(38, 18, 6, 0.32);
+      pointer-events: none;
+      z-index: 2;
+    }
+
+    .action-btn.primary::before {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(108deg, transparent 22%, rgba(255, 255, 255, 0.5) 50%, transparent 78%);
+      transform: translate3d(-120%, 0, 0);
+      animation: btnShine 5.6s cubic-bezier(0.4, 0, 0.2, 1) infinite;
+      pointer-events: none;
+      z-index: 1;
+      will-change: transform;
+    }
+
+    @keyframes btnShine {
+      0%, 62% { transform: translate3d(-120%, 0, 0); }
+      100%    { transform: translate3d(130%, 0, 0); }
+    }
+
+    /* Priority #2: Stitched Brand-Emerald OSTRICH Leather Patch Call CTA */
+    .call-btn {
+      border-radius: 21px;
+      color: #FFFFFF;
+    }
+
+    .call-btn::after {
+      border-radius: 15px !important;
+      border-color: rgba(251, 240, 217, 0.42) !important;
+    }
+
+    .act-right {
+      display: flex;
+      align-items: center;
+      gap: 13px;
+      min-width: 0;
+      position: relative;
+      z-index: 3;
+    }
+
+    .act-icon {
+      width: 46px;
+      height: 46px;
+      border-radius: 14px;
+      display: grid;
+      place-items: center;
+      flex-shrink: 0;
+      transition: transform 0.24s var(--ease-spring);
+    }
+
+    .action-btn.primary .act-icon {
+      background: rgba(34, 16, 6, 0.14);
+      border: 1px solid rgba(34, 16, 6, 0.18);
+      color: #1E1006;
+    }
+
+    .call-btn .act-icon {
+      background: linear-gradient(135deg, rgba(244, 221, 179, 0.26), rgba(34, 14, 5, 0.56));
+      border: 1px solid rgba(251, 240, 217, 0.54);
+      color: var(--oak-200);
+      box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.34);
+    }
+
+    .action-btn.is-pressed .act-icon { transform: scale(1.1); }
+    .call-btn.is-pressed .act-icon svg { animation: phoneRing 0.45s ease-in-out; }
+
+    @keyframes phoneRing {
+      0%, 100% { transform: rotate(0deg); }
+      25% { transform: rotate(-14deg); }
+      50% { transform: rotate(14deg); }
+      75% { transform: rotate(-10deg); }
+    }
+
+    .act-text {
+      display: flex;
+      flex-direction: column;
+      gap: 3px;
+      min-width: 0;
+    }
+
+    .act-text strong { font-size: 1.04rem; font-weight: 800; line-height: 1.3; }
+    .act-text span   { font-size: 0.9rem; font-weight: 600; opacity: 0.94; }
+    .call-btn .act-text strong { text-shadow: 0 2px 8px rgba(24, 9, 2, 0.72); }
+    .call-btn .act-text span   { color: var(--oak-200); text-shadow: 0 1px 6px rgba(24, 9, 2, 0.65); }
+
+    .act-arrow {
+      position: relative;
+      z-index: 3;
+      width: 32px;
+      height: 32px;
+      border-radius: 50%;
+      display: grid;
+      place-items: center;
+      flex-shrink: 0;
+      transition: transform 0.22s var(--ease-luxury);
+    }
+
+    .action-btn.primary .act-arrow { background: rgba(34, 16, 6, 0.12); color: #1E1006; }
+    .call-btn .act-arrow           { background: rgba(34, 14, 5, 0.58); border: 1px solid rgba(251, 240, 217, 0.38); color: var(--oak-200); }
+
+    .action-btn.primary.is-pressed .act-arrow { transform: translate(-3px, -3px); }
+    .call-btn.is-pressed .act-arrow           { transform: translateX(-5px); }
+
+    @media (hover: hover) {
+      .action-btn:hover { transform: translateY(-2px); border-color: rgba(255, 250, 238, 0.72); }
+      .action-btn:hover .act-icon { transform: scale(1.08); }
+      .action-btn.primary:hover .act-arrow { transform: translate(-3px, -3px); }
+      .call-btn:hover .act-arrow { transform: translateX(-4px); }
+      .call-btn:hover .act-icon svg { animation: phoneRing 0.5s ease-in-out; }
+    }
+
+    /* Golden Touch Ripple */
+    .cs-ripple {
+      position: absolute;
+      border-radius: 50%;
+      pointer-events: none;
+      z-index: 5;
+      background: radial-gradient(circle, rgba(255, 252, 240, 0.56) 0%, rgba(244, 221, 179, 0.22) 54%, transparent 72%);
+      transform: scale(0);
+      opacity: 0.95;
+      will-change: transform, opacity;
+      animation: rippleOut 0.52s cubic-bezier(0.2, 0.8, 0.3, 1) forwards;
+    }
+
+    @keyframes rippleOut { to { transform: scale(1); opacity: 0; } }
+
+    /* Section Label with Stitched Leather Pill Backdrop for 100% Crisp Readability */
+    .sec-label {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      padding: 4px 2px 0;
+    }
+
+    .sec-label-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      padding: 5px 14px;
+      border-radius: 999px;
+      background: linear-gradient(135deg, rgba(66, 33, 15, 0.92), rgba(38, 17, 7, 0.95));
+      border: 1px solid rgba(244, 221, 179, 0.56);
+      box-shadow: 0 6px 16px rgba(0, 28, 18, 0.48), inset 0 1px 0 rgba(255, 248, 232, 0.26);
+      font-size: 0.83rem;
+      font-weight: 800;
+      color: var(--oak-200);
+      white-space: nowrap;
+    }
+
+    .sec-label-pill::before {
+      content: '';
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+      background: linear-gradient(135deg, #FFF3D4, #C89352);
+    }
+
+    .sec-label::after {
+      content: '';
+      flex: 1;
+      height: 1.5px;
+      border-top: 1.5px dashed rgba(251, 240, 217, 0.46);
+    }
+
+    /* ========================================================================
+       6. UNIFIED BRANCH CARD — STITCHED PEBBLED FLOATER EMERALD LEATHER PANEL
+       ======================================================================== */
+    .unified-branch-card {
+      border-radius: 24px;
+      padding: 15px 14px 16px;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    .branch-switch-track {
+      position: relative;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      padding: 4px;
+      border-radius: 15px;
+      background: rgba(26, 11, 5, 0.76);
+      border: 1px solid rgba(244, 221, 179, 0.4);
+      z-index: 3;
+    }
+
+    .branch-slider-bg {
+      position: absolute;
+      top: 4px;
+      right: 4px;
+      bottom: 4px;
+      width: calc(50% - 4px);
+      border-radius: 11px;
+      background:
+        linear-gradient(135deg, rgba(250, 224, 174, 0.95), rgba(208, 154, 88, 0.94)),
+        url('assets/images/oak-wood.jpg') center/cover no-repeat;
+      background-blend-mode: hard-light;
+      box-shadow: 0 6px 16px -6px rgba(0, 36, 22, 0.52), inset 0 1px 0 rgba(255, 255, 255, 0.78);
+      transition: transform 0.42s var(--ease-spring);
+      will-change: transform;
+      pointer-events: none;
+    }
+
+    .branch-switch-track[data-active="babolsar"] .branch-slider-bg {
+      transform: translate3d(-100%, 0, 0);
+    }
+
+    .b-switch-btn {
+      position: relative;
+      z-index: 2;
+      border: none;
+      background: transparent;
+      padding: 10px 8px;
+      border-radius: 11px;
+      font-size: 0.86rem;
+      font-weight: 800;
+      color: rgba(255, 253, 248, 0.9);
+      transition: color 0.25s ease;
+      white-space: nowrap;
+      -webkit-tap-highlight-color: transparent;
+    }
+
+    .b-switch-btn.is-active { color: #1E1006; }
+
+    .map-visual {
+      position: relative;
+      z-index: 3;
+      display: block;
+      height: 174px;
+      border-radius: 17px;
+      overflow: hidden;
+      background: #01573A;
+      border: 1.5px solid rgba(251, 240, 217, 0.46);
+      box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.32), 0 10px 24px -14px rgba(0, 34, 22, 0.62);
+      -webkit-tap-highlight-color: transparent;
+    }
+
+    .map-layer {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center;
+      opacity: 0;
+      transform: scale(1.12);
+      transition:
+        opacity 0.55s cubic-bezier(0.22, 1, 0.36, 1),
+        transform 0.75s cubic-bezier(0.16, 1, 0.3, 1);
+      will-change: opacity, transform;
+    }
+
+    .map-layer.is-active { opacity: 1; transform: scale(1); }
+
+    .map-beacon {
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+      z-index: 3;
+      pointer-events: none;
+    }
+
+    .beacon-ring,
+    .beacon-ring-2 {
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      width: 58px;
+      height: 58px;
+      margin: -29px 0 0 -29px;
+      border-radius: 50%;
+      background: rgba(244, 221, 179, 0.24);
+      border: 1.5px solid rgba(255, 244, 218, 0.88);
+      will-change: transform, opacity;
+      animation: beaconPulse 2.8s cubic-bezier(0.2, 0.8, 0.3, 1) infinite;
+    }
+
+    .beacon-ring-2 { animation-delay: 1.4s; }
+
+    @keyframes beaconPulse {
+      0%   { transform: scale(0.48); opacity: 0.92; }
+      100% { transform: scale(1.85); opacity: 0; }
+    }
+
+    .beacon-pin {
+      position: relative;
+      width: 38px;
+      height: 38px;
+      border-radius: 50%;
+      background: linear-gradient(135deg, #FFF0CC, #CE9A5B);
+      color: #01462E;
+      display: grid;
+      place-items: center;
+      box-shadow: 0 8px 20px rgba(0, 38, 24, 0.55), 0 0 0 3px rgba(1, 87, 58, 0.92), inset 0 1px 1px rgba(255, 255, 255, 0.88);
+      will-change: transform;
+      animation: pinFloat 3.4s ease-in-out infinite;
+    }
+
+    .beacon-pin.is-dropping { animation: pinDrop 0.56s cubic-bezier(0.22, 1.35, 0.5, 1) forwards; }
+
+    @keyframes pinDrop {
+      0%   { transform: translate3d(0, -34px, 0) scale(0.72); opacity: 0.3; }
+      65%  { transform: translate3d(0, 4px, 0) scale(1.08); opacity: 1; }
+      100% { transform: translate3d(0, 0, 0) scale(1); opacity: 1; }
+    }
+
+    @keyframes pinFloat {
+      0%, 100% { transform: translate3d(0, 0, 0); }
+      50%      { transform: translate3d(0, -4px, 0); }
+    }
+
+    .map-visual::after {
+      content: '';
+      position: absolute;
+      inset: 0;
+      z-index: 2;
+      pointer-events: none;
+      border-radius: inherit;
+      background: linear-gradient(180deg, rgba(0, 56, 37, 0.22) 0%, transparent 32%, transparent 66%, rgba(0, 52, 34, 0.38) 100%);
+    }
+
+    .map-float-badge {
+      position: absolute;
+      top: 10px;
+      right: 10px;
+      z-index: 5;
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      padding: 6px 12px;
+      border-radius: 999px;
+      background: rgba(1, 74, 49, 0.9);
+      border: 1px solid rgba(255, 248, 232, 0.45);
+      box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.3), 0 6px 16px rgba(0, 34, 22, 0.42);
+      color: #fff;
+      font-size: 0.8rem;
+      font-weight: 800;
+      pointer-events: none;
+    }
+
+    .map-float-badge .dot-live {
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+      background: #FCE6B4;
+      animation: dotBlink 2.2s ease-in-out infinite;
+    }
+
+    @keyframes dotBlink {
+      0%, 100% { opacity: 1; }
+      50%      { opacity: 0.42; }
+    }
+
+    .map-coords-chip {
+      position: absolute;
+      bottom: 9px;
+      left: 10px;
+      z-index: 5;
+      padding: 4px 10px;
+      border-radius: 999px;
+      background: rgba(1, 68, 45, 0.88);
+      border: 1px solid rgba(255, 248, 232, 0.36);
+      color: rgba(255, 252, 245, 0.95);
+      font-size: 0.69rem;
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+      pointer-events: none;
+    }
+
+    .branch-body {
+      padding: 0 4px;
+      display: flex;
+      flex-direction: column;
+      gap: 11px;
+      position: relative;
+      z-index: 3;
+      transition: opacity 0.22s ease, transform 0.26s var(--ease-luxury);
+    }
+
+    .branch-body.is-swapping { opacity: 0.2; transform: translate3d(0, 6px, 0); }
+
+    .branch-head { display: flex; align-items: center; justify-content: space-between; gap: 8px; }
+    .branch-head strong {
+      font-family: var(--font-display);
+      font-size: 1.18rem;
+      font-weight: 800;
+      color: #fff;
+      text-shadow: 0 2px 8px rgba(22, 9, 3, 0.65);
+    }
+
+    .branch-tag {
+      font-size: 0.77rem;
+      font-weight: 700;
+      padding: 4px 11px;
+      border-radius: 999px;
+      background: rgba(34, 15, 6, 0.72);
+      border: 1px solid rgba(244, 221, 179, 0.48);
+      color: var(--oak-200);
+      white-space: nowrap;
+    }
+
+    .branch-addr {
+      margin: 0;
+      font-size: 0.93rem;
+      line-height: 1.85;
+      color: #FFFDF8;
+      min-height: 52px;
+      text-shadow: 0 1px 6px rgba(22, 9, 3, 0.68);
+    }
+
+    .branch-btns { display: grid; grid-template-columns: 1.12fr 1fr 0.96fr; gap: 8px; }
+
+    .glass-chip {
+      position: relative;
+      overflow: hidden;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      min-height: 44px;
+      padding: 10px 8px;
+      border-radius: 14px;
+      border: 1px solid rgba(244, 221, 179, 0.44);
+      background: rgba(34, 15, 6, 0.74);
+      box-shadow: inset 0 1px 0 rgba(255, 248, 232, 0.26);
+      color: #fff;
+      font-size: 0.84rem;
+      font-weight: 700;
+      white-space: nowrap;
+      transition: transform 0.18s var(--ease-luxury), background 0.18s ease, color 0.18s ease;
+      -webkit-tap-highlight-color: transparent;
+    }
+
+    .glass-chip.map-accent {
+      background: linear-gradient(150deg, rgba(226, 180, 114, 0.34), rgba(44, 20, 8, 0.76));
+      border-color: rgba(248, 226, 186, 0.62);
+      color: var(--oak-200);
+    }
+
+    .glass-chip.is-pressed,
+    .glass-chip.copied {
+      background: linear-gradient(135deg, #F4D8A4, #CE9A5B);
+      border-color: rgba(255, 252, 244, 0.8);
+      color: #1A0E06;
+    }
+
+    @media (hover: hover) {
+      .glass-chip:hover {
+        background: linear-gradient(135deg, #F4D8A4, #CE9A5B);
+        border-color: rgba(255, 252, 244, 0.8);
+        color: #1A0E06;
+        transform: translateY(-2px);
+      }
+    }
+
+    /* ========================================================================
+       7. SWIPEABLE 7-PHOTO GALLERY — EMBOSSED CROCODILE LEATHER LOOKBOOK FOLIO
+       ======================================================================== */
+    .gallery-card {
+      border-radius: 24px;
+      padding: 16px 14px 16px;
+      display: flex;
+      flex-direction: column;
+      gap: 11px;
+    }
+
+    .gallery-intro {
+      position: relative;
+      z-index: 3;
+      padding: 0 2px;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+
+    .gallery-intro-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+    }
+
+    .gallery-intro-head strong {
+      font-family: var(--font-display);
+      font-size: 1.1rem;
+      font-weight: 800;
+      color: #fff;
+      text-shadow: 0 2px 8px rgba(24, 9, 3, 0.68);
+    }
+
+    .gallery-count-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      padding: 4px 10px;
+      border-radius: 999px;
+      background: rgba(34, 14, 5, 0.78);
+      border: 1px solid rgba(244, 221, 179, 0.52);
+      color: var(--oak-200);
+      font-size: 0.75rem;
+      font-weight: 800;
+      white-space: nowrap;
+    }
+
+    .gallery-desc {
+      margin: 0;
+      font-size: 0.86rem;
+      line-height: 1.78;
+      color: #FFFDF8;
+      text-shadow: 0 1px 6px rgba(24, 9, 3, 0.68);
+    }
+
+    .product-tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+    }
+
+    .p-tag {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      padding: 4px 10px;
+      border-radius: 999px;
+      background: rgba(34, 14, 5, 0.74);
+      border: 1px solid rgba(244, 221, 179, 0.4);
+      color: var(--oak-200);
+      font-size: 0.74rem;
+      font-weight: 700;
+    }
+
+    .gallery-viewport {
+      position: relative;
+      z-index: 3;
+      width: 100%;
+      aspect-ratio: 4 / 3;
+      border-radius: 18px;
+      overflow: hidden;
+      background: #2A1207;
+      border: 1.5px solid rgba(244, 221, 179, 0.56);
+      box-shadow: 0 14px 28px -14px rgba(18, 7, 2, 0.76);
+      touch-action: pan-y;
+      user-select: none;
+    }
+
+    .gallery-track {
+      display: flex;
+      width: 100%;
+      height: 100%;
+      direction: ltr;
+      transition: transform 0.46s cubic-bezier(0.22, 1, 0.36, 1);
+      will-change: transform;
+    }
+
+    .gallery-track.is-dragging { transition: none; }
+
+    .gallery-slide {
+      position: relative;
+      flex: 0 0 100%;
+      width: 100%;
+      height: 100%;
+      overflow: hidden;
+    }
+
+    .gallery-slide img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center;
+      pointer-events: none;
+    }
+
+    .gallery-slide-overlay {
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(180deg, rgba(0, 48, 31, 0.12) 0%, transparent 45%, rgba(0, 40, 26, 0.82) 100%);
+      pointer-events: none;
+    }
+
+    .gallery-caption {
+      position: absolute;
+      right: 12px;
+      left: 12px;
+      bottom: 10px;
+      z-index: 3;
+      direction: rtl;
+      text-align: right;
+      font-size: 0.8rem;
+      font-weight: 700;
+      color: #FFFDF8;
+      line-height: 1.5;
+      text-shadow: 0 2px 8px rgba(0, 28, 18, 0.9);
+      pointer-events: none;
+    }
+
+    .gallery-nav-btn {
+      position: absolute;
+      top: 50%;
+      transform: translateY(-50%);
+      z-index: 5;
+      width: 34px;
+      height: 34px;
+      border-radius: 50%;
+      border: 1px solid rgba(255, 246, 226, 0.64);
+      background: rgba(42, 18, 7, 0.82);
+      color: #FFFDF8;
+      display: grid;
+      place-items: center;
+      box-shadow: 0 6px 16px rgba(20, 8, 2, 0.55);
+      transition: transform 0.18s ease, background 0.18s ease;
+      -webkit-tap-highlight-color: transparent;
+    }
+
+    .gallery-nav-btn.prev { right: 9px; }
+    .gallery-nav-btn.next { left: 9px; }
+    .gallery-nav-btn:active,
+    .gallery-nav-btn.is-pressed { transform: translateY(-50%) scale(0.9); background: #E3BC82; color: #1E1006; }
+
+    .gallery-zoom-btn {
+      position: absolute;
+      top: 9px;
+      left: 9px;
+      z-index: 5;
+      width: 32px;
+      height: 32px;
+      border-radius: 10px;
+      border: 1px solid rgba(255, 246, 226, 0.54);
+      background: rgba(42, 18, 7, 0.82);
+      color: var(--oak-200);
+      display: grid;
+      place-items: center;
+      box-shadow: 0 4px 12px rgba(20, 8, 2, 0.52);
+      transition: transform 0.18s ease, background 0.18s ease;
+      -webkit-tap-highlight-color: transparent;
+    }
+
+    .gallery-zoom-btn.is-pressed { transform: scale(0.9); background: var(--oak-300); color: #1E1006; }
+
+    .gallery-dots {
+      position: relative;
+      z-index: 3;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      direction: ltr;
+      padding-top: 2px;
+    }
+
+    .g-dot {
+      width: 7px;
+      height: 7px;
+      padding: 0;
+      border: none;
+      border-radius: 99px;
+      background: rgba(255, 250, 238, 0.42);
+      transition: width 0.32s var(--ease-spring), background 0.25s ease;
+      -webkit-tap-highlight-color: transparent;
+    }
+
+    .g-dot.is-active {
+      width: 24px;
+      background: linear-gradient(90deg, #FCE6B4, #D6A263);
+    }
+
+    /* Fullscreen Lightbox */
+    .lightbox-backdrop {
+      position: fixed;
+      inset: 0;
+      z-index: 9850;
+      background: rgba(0, 44, 29, 0.94);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 14px;
+      padding: 20px 14px;
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 0.26s ease;
+    }
+
+    .lightbox-backdrop.is-open { opacity: 1; pointer-events: auto; }
+
+    .lightbox-top {
+      width: 100%;
+      max-width: 560px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      color: var(--oak-200);
+      font-size: 0.85rem;
+      font-weight: 800;
+    }
+
+    .lightbox-img-wrap {
+      width: 100%;
+      max-width: 560px;
+      border-radius: 20px;
+      overflow: hidden;
+      border: 1.5px solid rgba(251, 240, 217, 0.5);
+      box-shadow: 0 24px 54px rgba(0, 24, 15, 0.65);
+      background: #014A31;
+    }
+
+    .lightbox-img-wrap img { width: 100%; height: auto; display: block; }
+
+    .lightbox-caption {
+      max-width: 560px;
+      text-align: center;
+      font-size: 0.88rem;
+      line-height: 1.75;
+      color: #FFFDF8;
+      margin: 0;
+    }
+
+    .lightbox-controls { display: flex; align-items: center; gap: 14px; }
+
+    .lb-btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      padding: 9px 16px;
+      border-radius: 999px;
+      border: 1px solid rgba(251, 240, 217, 0.48);
+      background: rgba(0, 62, 41, 0.78);
+      color: #fff;
+      font-size: 0.82rem;
+      font-weight: 700;
+    }
+
+    /* ========================================================================
+       8. HONORS CASE — SADDLE-STITCHED EMERALD CALFSKIN LEATHER PANEL
+       ======================================================================== */
+    .details-box {
+      border-radius: 24px;
+      padding: 16px 14px 16px;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .honors-wrap {
+      position: relative;
+      z-index: 3;
+      display: flex;
+      flex-direction: column;
+      gap: 9px;
+    }
+
+    .honor-btn {
+      width: 100%;
+      position: relative;
+      overflow: hidden;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      padding: 13px 14px;
+      border-radius: 16px;
+      background: linear-gradient(130deg, rgba(244, 221, 179, 0.24), rgba(38, 16, 7, 0.72));
+      border: 1px solid rgba(244, 221, 179, 0.56);
+      box-shadow: inset 0 1px 0 rgba(255, 248, 232, 0.34);
+      color: var(--oak-200);
+      font-size: 0.88rem;
+      font-weight: 700;
+      text-align: right;
+      line-height: 1.55;
+      transition: transform 0.2s var(--ease-luxury), border-color 0.2s ease;
+      -webkit-tap-highlight-color: transparent;
+    }
+
+    .honor-btn-right { display: flex; align-items: center; gap: 10px; min-width: 0; }
+
+    .honor-badge-ico {
+      width: 36px;
+      height: 36px;
+      border-radius: 11px;
+      display: grid;
+      place-items: center;
+      flex-shrink: 0;
+      background: rgba(34, 14, 5, 0.76);
+      border: 1px solid rgba(244, 221, 179, 0.52);
+      color: #FCE4AE;
+    }
+
+    .honor-open-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      font-size: 0.72rem;
+      font-weight: 800;
+      padding: 5px 10px;
+      border-radius: 999px;
+      background: rgba(34, 14, 5, 0.76);
+      border: 1px solid rgba(244, 221, 179, 0.54);
+      color: #FFFDF8;
+      white-space: nowrap;
+      flex-shrink: 0;
+    }
+
+    .honor-btn.is-pressed .honor-open-pill { background: var(--oak-300); color: #1A0E06; }
+
+    .honor-btn::after {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(105deg, transparent 32%, rgba(255, 255, 255, 0.26) 50%, transparent 68%);
+      transform: translate3d(120%, 0, 0);
+      will-change: transform;
+      animation: medalGleam 6.4s ease-in-out infinite;
+      pointer-events: none;
+    }
+
+    .honor-btn:nth-child(2)::after { animation-delay: 1.8s; }
+
+    @keyframes medalGleam {
+      0%, 66% { transform: translate3d(120%, 0, 0); }
+      100%    { transform: translate3d(-120%, 0, 0); }
+    }
+
+    .license-note {
+      position: relative;
+      z-index: 3;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 7px;
+      padding: 9px 12px;
+      border-radius: 13px;
+      background: rgba(34, 14, 5, 0.72);
+      border: 1px solid rgba(244, 221, 179, 0.38);
+      color: #FFFDF8;
+      font-size: 0.78rem;
+      font-weight: 700;
+      text-align: center;
+    }
+
+    /* ========================================================================
+       9. DUAL-EMBLEM 3D COINS MODAL — CHESTNUT OSTRICH LEATHER PRESENTATION BOX
+       ======================================================================== */
+    .seal-backdrop {
+      position: fixed;
+      inset: 0;
+      z-index: 9800;
+      background: rgba(14, 10, 6, 0.84);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 18px;
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 0.28s ease;
+    }
+
+    .seal-backdrop.is-open { opacity: 1; pointer-events: auto; }
+
+    .seal-modal-wrap {
+      width: 100%;
+      max-width: 400px;
+      transform: translate3d(0, 22px, 0) scale(0.94);
+      transition: transform 0.36s cubic-bezier(0.16, 1, 0.3, 1);
+      will-change: transform;
+    }
+
+    .seal-backdrop.is-open .seal-modal-wrap { transform: translate3d(0, 0, 0) scale(1); }
+
+    .seal-card {
+      border-radius: 28px;
+      padding: 20px 20px 22px;
+      text-align: center;
+      background:
+        linear-gradient(155deg, rgba(72, 34, 14, 0.56) 0%, rgba(44, 19, 8, 0.74) 58%, rgba(28, 11, 4, 0.84) 100%),
+        url('assets/images/brown-ostrich.jpg') center/cover no-repeat;
+      border: 1.5px solid rgba(244, 221, 179, 0.64);
+      box-shadow: 0 28px 60px rgba(14, 6, 2, 0.78), inset 0 1.5px 1px rgba(255, 248, 232, 0.5);
+      position: relative;
+      overflow: hidden;
+    }
+
+    .seal-card::after {
+      content: '';
+      position: absolute;
+      inset: 7px;
+      border-radius: 21px;
+      border: 1px dashed rgba(244, 221, 179, 0.42);
+      pointer-events: none;
+    }
+
+    .seal-top-bar { position: relative; z-index: 3; display: flex; align-items: center; justify-content: space-between; gap: 10px; margin-bottom: 14px; }
+
+    .seal-tabs {
+      display: inline-flex;
+      background: rgba(28, 12, 5, 0.74);
+      border: 1px solid rgba(255, 246, 228, 0.34);
+      border-radius: 999px;
+      padding: 3px;
+      gap: 3px;
+    }
+
+    .seal-tab {
+      border: none;
+      background: transparent;
+      color: rgba(255, 253, 248, 0.88);
+      font-size: 0.78rem;
+      font-weight: 700;
+      padding: 6px 12px;
+      border-radius: 999px;
+      transition: background 0.22s ease, color 0.22s ease;
+    }
+
+    .seal-tab.active {
+      background: linear-gradient(135deg, #F6E0B4, #D19F62);
+      color: #1A0E06;
+      font-weight: 800;
+    }
+
+    .seal-close {
+      width: 36px;
+      height: 36px;
+      border-radius: 50%;
+      border: 1px solid rgba(255, 246, 228, 0.48);
+      background: rgba(34, 14, 5, 0.76);
+      color: #fff;
+      display: grid;
+      place-items: center;
+    }
+
+    .medallion-stage {
+      position: relative;
+      z-index: 3;
+      perspective: 760px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 10px;
+      margin: 4px 0 16px;
+    }
+
+    .coin-rotator {
+      position: relative;
+      width: 160px;
+      height: 160px;
+      transform-style: preserve-3d;
+      transition: transform 0.78s cubic-bezier(0.22, 1, 0.36, 1);
+      will-change: transform;
+      cursor: grab;
+      touch-action: none;
+    }
+
+    .coin-rotator:active { cursor: grabbing; }
+
+    .coin-face {
+      position: absolute;
+      inset: 0;
+      border-radius: 50%;
+      backface-visibility: hidden;
+      -webkit-backface-visibility: hidden;
+      display: grid;
+      place-items: center;
+      overflow: hidden;
+    }
+
+    .coin-unesco {
+      background: radial-gradient(circle at 30% 26%, #FFFBF0 0%, #F5D89B 34%, #C48F49 72%, #754E1C 100%);
+      box-shadow:
+        0 20px 42px -12px rgba(0, 34, 22, 0.72),
+        0 0 34px -6px rgba(248, 218, 152, 0.56),
+        inset 0 2px 3px rgba(255, 255, 255, 0.92),
+        inset 0 -3px 6px rgba(72, 42, 12, 0.62);
+    }
+
+    .coin-national {
+      transform: rotateY(180deg);
+      background: radial-gradient(circle at 32% 28%, #FFF0DE 0%, #DF9F66 36%, #995B2B 74%, #52290F 100%);
+      box-shadow:
+        0 20px 42px -12px rgba(0, 34, 22, 0.72),
+        0 0 34px -6px rgba(226, 166, 110, 0.52),
+        inset 0 2px 3px rgba(255, 244, 226, 0.88),
+        inset 0 -3px 6px rgba(56, 24, 8, 0.66);
+    }
+
+    .coin-foil {
+      position: absolute;
+      inset: -38%;
+      background: linear-gradient(
+        118deg,
+        transparent 18%,
+        rgba(255, 255, 255, 0.14) 34%,
+        rgba(255, 252, 236, 0.72) 48%,
+        rgba(255, 224, 152, 0.4) 56%,
+        transparent 76%
+      );
+      will-change: transform;
+      animation: foilSweep 4s ease-in-out infinite alternate;
+      pointer-events: none;
+    }
+
+    @keyframes foilSweep {
+      0%   { transform: translate3d(-24%, -16%, 0); }
+      100% { transform: translate3d(24%, 16%, 0); }
+    }
+
+    .coin-svg {
+      position: relative;
+      z-index: 2;
+      width: 144px;
+      height: 144px;
+      color: #2A1605;
+      pointer-events: none;
+    }
+
+    .drag-hint { font-size: 0.75rem; color: var(--oak-200); font-weight: 700; }
+
+    .seal-copy { position: relative; z-index: 3; transition: opacity 0.22s ease; }
+    .seal-copy.is-swapping { opacity: 0.15; }
+
+    .seal-en { display: block; font-size: 0.72rem; letter-spacing: 0.15em; text-transform: uppercase; color: var(--oak-200); font-weight: 700; margin-bottom: 6px; }
+    .seal-title { font-family: var(--font-display); margin: 0 0 10px; font-size: 1.32rem; font-weight: 800; color: #fff; line-height: 1.4; }
+    .seal-desc  { margin: 0 0 16px; font-size: 0.89rem; line-height: 1.85; color: rgba(255, 253, 248, 0.95); }
+
+    .seal-stamp {
+      position: relative;
+      z-index: 3;
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      padding: 7px 14px;
+      border-radius: 999px;
+      background: rgba(34, 14, 5, 0.76);
+      border: 1px solid rgba(244, 221, 179, 0.52);
+      color: var(--oak-200);
+      font-size: 0.79rem;
+      font-weight: 800;
+    }
+
+    .mini-footer {
+      text-align: center;
+      padding-top: 4px;
+    }
+
+    .footer-pill {
+      display: inline-block;
+      padding: 6px 16px;
+      border-radius: 999px;
+      background: linear-gradient(135deg, rgba(58, 28, 12, 0.9), rgba(34, 14, 5, 0.94));
+      border: 1px solid rgba(244, 221, 179, 0.46);
+      font-size: 0.78rem;
+      font-weight: 700;
+      color: var(--oak-200);
+      line-height: 1.7;
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .brand-splash, .gold-motes { display: none; }
+      .stagger { opacity: 1; transform: none; transition: none; }
+      .leather-sheen, .action-btn.primary::before, .beacon-ring, .beacon-ring-2,
+      .beacon-pin, .dot-live, .honor-btn::after, .coin-foil {
+        animation: none;
+      }
+    }
+  </style>
+</head>
+<body>
+  <!-- 1. Embossed Brand-Emerald Crocodile Leather Splash (~0.92s, tap to skip) -->
+  <div class="brand-splash" id="brandSplash" aria-hidden="true">
+    <div class="stamp-stage">
+      <div class="heat-ring"></div>
+      <img src="assets/images/logo.png?v=2" alt="چرم شمال" class="splash-logo" />
+    </div>
+    <div class="splash-line"></div>
+    <div class="splash-caption">شرکت صنایع دستدوز چرم شمال ایرانیان</div>
+  </div>
+
+  <!-- 2. Full-Clarity Auto-Cycling 4-Texture Brand-Emerald Leather Backdrop -->
+  <div class="leather-cinema" aria-hidden="true">
+    <div class="cinema-slide is-active"><img src="assets/images/emerald-croc.jpg" alt="" fetchpriority="high" decoding="async" /></div>
+    <div class="cinema-slide"><img src="assets/images/emerald-ostrich.jpg" alt="" loading="lazy" decoding="async" /></div>
+    <div class="cinema-slide"><img src="assets/images/emerald-pebble.jpg" alt="" loading="lazy" decoding="async" /></div>
+    <div class="cinema-slide"><img src="assets/images/emerald-stitch.jpg" alt="" loading="lazy" decoding="async" /></div>
+  </div>
+
+  <!-- Soft Luminous Champagne-Gold Motes -->
+  <div class="gold-motes" aria-hidden="true">
+    <span class="mote" style="--x: 12%; --s: 4px; --dur: 11s; --del: -2s; --dx: 16px; --o: 0.58;"></span>
+    <span class="mote" style="--x: 34%; --s: 3px; --dur: 13s; --del: -6s; --dx: -14px; --o: 0.48;"></span>
+    <span class="mote" style="--x: 56%; --s: 4.5px; --dur: 10.5s; --del: -4s; --dx: 12px; --o: 0.56;"></span>
+    <span class="mote" style="--x: 78%; --s: 3.5px; --dur: 12.5s; --del: -8s; --dx: -16px; --o: 0.52;"></span>
+    <span class="mote" style="--x: 90%; --s: 3px; --dur: 14s; --del: -3s; --dx: -10px; --o: 0.44;"></span>
+  </div>
+
+  <main class="sheet">
+
+    <!-- 3. 3D 180° FLIPPABLE HONEY-OAK & HOT-STAMPED LEATHER PLAQUE -->
+    <section class="plaque-scene stagger" style="--d: 20ms" aria-label="معرفی برند و کارت دیجیتال">
+      <div class="plaque-flipper" id="plaqueFlipper">
+
+        <!-- FRONT FACE: Sunlit Cognac Cowhide Leather + 4 Brass Rivets + Saddle Stitch -->
+        <header class="plaque-face">
+          <div class="leather-front">
+            <span class="rivet tr"></span>
+            <span class="rivet tl"></span>
+            <span class="rivet br"></span>
+            <span class="rivet bl"></span>
+
+            <button type="button" class="flip-trigger touch-fx" id="flipToBack" aria-label="مشاهده پشت کارت">
+              <span>پشت کارت</span>
+              <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a9 9 0 0 0-9-9 9.75 9.75 0 0 0-6.74 2.74L3 8"/><path d="M3 3v5h5"/></svg>
+            </button>
+
+            <div class="leather-sheen" aria-hidden="true"></div>
+
+            <div class="stamped-logo-wrap">
+              <img src="assets/images/logo.png?v=2" alt="لوگوی داغ‌خورده چرم شمال" class="stamped-logo" />
+            </div>
+            <h1 class="plaque-title">شرکت صنایع دستدوز چرم شمال ایرانیان</h1>
+            <p class="plaque-sub">تولیدکننده انواع محصولات چرم طبیعی دست‌دوز</p>
+          </div>
+        </header>
+
+        <!-- BACK FACE: Minimal Embossed Emerald Crocodile Card (ONLY Logo + Phone + Website) -->
+        <div class="plaque-face plaque-back-face">
+          <div class="leather-back">
+            <span class="rivet tr"></span>
+            <span class="rivet tl"></span>
+            <span class="rivet br"></span>
+            <span class="rivet bl"></span>
+
+            <button type="button" class="flip-back-btn touch-fx" id="flipToFront" aria-label="بازگشت به روی کارت">
+              <span>روی کارت</span>
+              <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8"/><path d="M3 3v5h5"/></svg>
+            </button>
+
+            <img src="assets/images/logo-mark.png" alt="لوگوی چرم شمال" class="back-logo-center" />
+            <div class="back-divider" aria-hidden="true"></div>
+
+            <div class="back-links-col">
+              <a href="tel:+989119115619" class="back-contact-link">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#F4DDB3" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.362 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.338 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                <span class="ltr">+98 911 911 5619</span>
+              </a>
+              <a href="https://charmshomal.ir" target="_blank" rel="noopener" class="back-site-link">
+                <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M2 12h20"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+                <span class="ltr">Charmshomal.ir</span>
+              </a>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- 4. PRIORITY ACTIONS (Stitched Tan Leather Instagram + Stitched Emerald Ostrich Call) -->
+    <section class="actions-stack" aria-label="دسترسی سریع">
+      <a href="https://www.instagram.com/shomal_leather" target="_blank" rel="noopener" class="action-btn primary touch-fx ripple-btn stagger" style="--d: 90ms">
+        <div class="act-right">
+          <div class="act-icon">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2.5" y="2.5" width="19" height="19" rx="5.5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.6" cy="6.4" r="1.2" fill="currentColor" stroke="none"/></svg>
+          </div>
+          <div class="act-text">
+            <strong>پیج اینستاگرام چرم شمال</strong>
+            <span class="ltr">@shomal_leather</span>
+          </div>
+        </div>
+        <span class="act-arrow" aria-hidden="true">
+          <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7"/><path d="M8 7h9v9"/></svg>
+        </span>
+      </a>
+
+      <a href="tel:+989119115619" class="action-btn call-btn leather-panel grain-ostrich touch-fx ripple-btn stagger" style="--d: 155ms">
+        <div class="act-right">
+          <div class="act-icon">
+            <svg width="23" height="23" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14.5 2.5a7 7 0 0 1 7 7"/><path d="M14.5 6.5a3 3 0 0 1 3 3"/><path d="M21 16.5v3a2 2 0 0 1-2.18 2 19.3 19.3 0 0 1-8.43-3 18.8 18.8 0 0 1-5.85-5.85 19.3 19.3 0 0 1-3-8.46A2 2 0 0 1 3.53 2h3a2 2 0 0 1 2 1.72c.12.94.35 1.86.68 2.75a2 2 0 0 1-.45 2.09L7.5 9.82a15.6 15.6 0 0 0 6.68 6.68l1.26-1.26a2 2 0 0 1 2.09-.45c.89.33 1.81.56 2.75.68A2 2 0 0 1 21 16.5z"/></svg>
+          </div>
+          <div class="act-text">
+            <strong>مدیریت آقای صورتی</strong>
+            <span class="ltr">+98 911 911 5619</span>
+          </div>
+        </div>
+        <span class="act-arrow" aria-hidden="true">
+          <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5"/><path d="m11 18-6-6 6-6"/></svg>
+        </span>
+      </a>
+    </section>
+
+    <!-- 5. UNIFIED BRANCH CARD — STITCHED PEBBLED FLOATER EMERALD LEATHER -->
+    <div class="sec-label stagger" style="--d: 210ms">
+      <span class="sec-label-pill">شعب فعال و نقشه مسیریابی</span>
+    </div>
+
+    <section class="unified-branch-card leather-panel grain-pebble oak-cap stagger" style="--d: 260ms" aria-label="شعب بابل و بابلسر">
+      <span class="rivet panel-rivet tr"></span>
+      <span class="rivet panel-rivet tl"></span>
+      <span class="rivet panel-rivet br"></span>
+      <span class="rivet panel-rivet bl"></span>
+
+      <div class="branch-switch-track" id="branchTrack" data-active="babol" role="tablist">
+        <span class="branch-slider-bg" aria-hidden="true"></span>
+        <button type="button" class="b-switch-btn is-active" data-branch-select="babol" role="tab" aria-selected="true">شعبه بابل</button>
+        <button type="button" class="b-switch-btn" data-branch-select="babolsar" role="tab" aria-selected="false">بابلسر • رویال مال</button>
+      </div>
+
+      <a href="https://maps.app.goo.gl/sEWLaVwtqs3wMwBx6" target="_blank" rel="noopener" class="map-visual touch-fx ripple-btn" id="branchMapLink" aria-label="باز کردن نقشه در گوگل مپ">
+        <img src="assets/images/map-babol.jpg?v=9" alt="نقشه شعبه بابل چرم شمال" class="map-layer is-active" id="mapImgBabol" />
+        <img src="assets/images/map-babolsar.jpg?v=9" alt="نقشه شعبه بابلسر رویال مال چرم شمال" class="map-layer" id="mapImgBabolsar" />
+
+        <div class="map-beacon">
+          <span class="beacon-ring"></span>
+          <span class="beacon-ring-2"></span>
+          <span class="beacon-pin" id="branchPin">
+            <svg width="19" height="19" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C7.86 2 4.5 5.36 4.5 9.5c0 5.38 6.53 11.77 6.81 12.04a1 1 0 0 0 1.38 0c.28-.27 6.81-6.66 6.81-12.04C19.5 5.36 16.14 2 12 2zm0 10.5a3 3 0 1 1 0-6 3 3 0 0 1 0 6z"/></svg>
+          </span>
+        </div>
+
+        <div class="map-float-badge">
+          <span class="dot-live"></span>
+          <span id="branchFloatTitle">بابل • بازار مبل زرگرمحله</span>
+        </div>
+        <div class="map-coords-chip ltr" id="branchCoords">36.5466° N, 52.6797° E</div>
+      </a>
+
+      <div class="branch-body" id="branchBody">
+        <div class="branch-head">
+          <strong id="branchName">شعبه بابل</strong>
+          <span class="branch-tag" id="branchTag">طبقه اول</span>
+        </div>
+        <p class="branch-addr" id="branchAddr">بابل، میدان ششم بهمن، بازار مبل زرگرمحله، طبقه اول، چرم شمال</p>
+        <div class="branch-btns">
+          <a href="https://maps.app.goo.gl/sEWLaVwtqs3wMwBx6" target="_blank" rel="noopener" class="glass-chip map-accent touch-fx ripple-btn" id="btnGmap">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+            <span>گوگل مپ</span>
+          </a>
+          <a href="https://nshn.ir/?lat=36.5465929&lng=52.6797112" target="_blank" rel="noopener" class="glass-chip map-accent touch-fx ripple-btn" id="btnNeshan">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><polygon points="3 11 22 2 13 21 11 13 3 11"/></svg>
+            <span>نشان</span>
+          </a>
+          <button type="button" class="glass-chip touch-fx ripple-btn" id="btnCopyAddr" data-copy="بابل، میدان ششم بهمن، بازار مبل زرگرمحله، طبقه اول، چرم شمال" data-copy-label="آدرس شعبه بابل کپی شد">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="13" height="13" rx="2.5"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
+            <span class="copy-txt">کپی آدرس</span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. SWIPEABLE 7-PHOTO GALLERY — EMBOSSED CROCODILE EMERALD LEATHER FOLIO -->
+    <div class="sec-label stagger" style="--d: 310ms">
+      <span class="sec-label-pill">گالری محصولات و فضای فروشگاه</span>
+    </div>
+
+    <section class="gallery-card leather-panel grain-croc oak-cap stagger" style="--d: 360ms" aria-label="گالری اسلایدی محصولات چرم شمال">
+      <span class="rivet panel-rivet tr"></span>
+      <span class="rivet panel-rivet tl"></span>
+      <span class="rivet panel-rivet br"></span>
+      <span class="rivet panel-rivet bl"></span>
+
+      <div class="gallery-intro">
+        <div class="gallery-intro-head">
+          <strong>کلکسیون محصولات دست‌دوز</strong>
+          <span class="gallery-count-pill">
+            <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="3"/><circle cx="9" cy="9" r="2"/><path d="m21 15-4.5-4.5a2 2 0 0 0-2.83 0L6 18.5"/></svg>
+            <span id="galleryCounter">۱ از ۷</span>
+          </span>
+        </div>
+        <p class="gallery-desc">
+          تولید و دوخت انواع محصولات چرم طبیعی خاص در حجم گسترده، طرح‌ها، بافت‌ها و رنگ‌بندی‌های منحصربه‌فرد؛ همراه با فروش عمده و جزئی چرم طبیعی و ابزارآلات دوخت.
+        </p>
+        <div class="product-tags">
+          <span class="p-tag">کیف اداری و مجلسی</span>
+          <span class="p-tag">کفش و کتانی چرم</span>
+          <span class="p-tag">کت و لباس چرم</span>
+          <span class="p-tag">کمربند و اکسسوری</span>
+        </div>
+      </div>
+
+      <div class="gallery-viewport" id="galleryViewport">
+        <div class="gallery-track" id="galleryTrack">
+          <div class="gallery-slide" data-caption="کلکسیون کیف‌های دست‌دوز چرم شترمرغ و کروکودیل در رنگ‌بندی متنوع">
+            <img src="assets/images/gallery-1.jpg" alt="کیف‌های دست‌دوز و کفش‌های چرم طبیعی چرم شمال" decoding="async" />
+            <div class="gallery-slide-overlay"></div>
+            <div class="gallery-caption">کلکسیون کیف‌های دست‌دوز چرم شترمرغ و کروکودیل در رنگ‌بندی متنوع</div>
+          </div>
+          <div class="gallery-slide" data-caption="نمای فروشگاه چرم شمال — مجتمع رویال مال بابلسر، پلاک ۱۲۸">
+            <img src="assets/images/gallery-2.jpg" alt="نمای بیرونی فروشگاه چرم شمال در رویال مال بابلسر" loading="lazy" decoding="async" />
+            <div class="gallery-slide-overlay"></div>
+            <div class="gallery-caption">نمای فروشگاه چرم شمال — مجتمع رویال مال بابلسر، پلاک ۱۲۸</div>
+          </div>
+          <div class="gallery-slide" data-caption="کیف‌های اداری، دوشی، لوفر و کفش‌های تمام‌چرم طبیعی">
+            <img src="assets/images/gallery-3.jpg" alt="قفسه‌های کیف اداری و کفش‌های تمام‌چرم طبیعی" loading="lazy" decoding="async" />
+            <div class="gallery-slide-overlay"></div>
+            <div class="gallery-caption">کیف‌های اداری، دوشی، لوفر و کفش‌های تمام‌چرم طبیعی</div>
+          </div>
+          <div class="gallery-slide" data-caption="کتانی‌های چرم طبیعی دست‌دوز و کیف‌های روزمره در رنگ‌های خاص">
+            <img src="assets/images/gallery-4.jpg" alt="کتانی‌های چرم طبیعی و کیف‌های روزمره دست‌دوز" loading="lazy" decoding="async" />
+            <div class="gallery-slide-overlay"></div>
+            <div class="gallery-caption">کتانی‌های چرم طبیعی دست‌دوز و کیف‌های روزمره در رنگ‌های خاص</div>
+          </div>
+          <div class="gallery-slide" data-caption="تنوع گسترده کیف‌های دوشی رنگارنگ، پیشبند و اکسسوری‌های چرمی">
+            <img src="assets/images/gallery-5.jpg" alt="کیف‌های دوشی رنگارنگ و پیشبندهای چرم دست‌دوز" loading="lazy" decoding="async" />
+            <div class="gallery-slide-overlay"></div>
+            <div class="gallery-caption">تنوع گسترده کیف‌های دوشی رنگارنگ، پیشبند و اکسسوری‌های چرمی</div>
+          </div>
+          <div class="gallery-slide" data-caption="فضای دوطبقه فروشگاه؛ کت و لباس چرم، کیف و محصولات سفارشی">
+            <img src="assets/images/gallery-6.jpg" alt="فضای دوطبقه فروشگاه چرم شمال با کت‌های چرمی و کیف‌ها" loading="lazy" decoding="async" />
+            <div class="gallery-slide-overlay"></div>
+            <div class="gallery-caption">فضای دوطبقه فروشگاه؛ کت و لباس چرم، کیف و محصولات سفارشی</div>
+          </div>
+          <div class="gallery-slide" data-caption="کمربندهای تمام‌چرم، کیف پول و دوخت‌های منحصربه‌فرد کارگاهی">
+            <img src="assets/images/gallery-7.jpg" alt="کمربندهای تمام‌چرم، کیف پول و اکسسوری‌های چرم شمال" loading="lazy" decoding="async" />
+            <div class="gallery-slide-overlay"></div>
+            <div class="gallery-caption">کمربندهای تمام‌چرم، کیف پول و دوخت‌های منحصربه‌فرد کارگاهی</div>
+          </div>
+        </div>
+
+        <button type="button" class="gallery-nav-btn prev touch-fx" id="galleryPrev" aria-label="تصویر قبلی">
+          <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m9 18 6-6-6-6"/></svg>
+        </button>
+        <button type="button" class="gallery-nav-btn next touch-fx" id="galleryNext" aria-label="تصویر بعدی">
+          <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m15 18-6-6 6-6"/></svg>
+        </button>
+
+        <button type="button" class="gallery-zoom-btn touch-fx" id="galleryZoomBtn" aria-label="بزرگ‌نمایی تصویر">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 3h6v6"/><path d="M9 21H3v-6"/><path d="M21 3l-7 7"/><path d="M3 21l7-7"/></svg>
+        </button>
+      </div>
+
+      <div class="gallery-dots" id="galleryDots" role="tablist" aria-label="انتخاب اسلاید گالری">
+        <button type="button" class="g-dot is-active" data-slide-to="0" aria-label="تصویر ۱"></button>
+        <button type="button" class="g-dot" data-slide-to="1" aria-label="تصویر ۲"></button>
+        <button type="button" class="g-dot" data-slide-to="2" aria-label="تصویر ۳"></button>
+        <button type="button" class="g-dot" data-slide-to="3" aria-label="تصویر ۴"></button>
+        <button type="button" class="g-dot" data-slide-to="4" aria-label="تصویر ۵"></button>
+        <button type="button" class="g-dot" data-slide-to="5" aria-label="تصویر ۶"></button>
+        <button type="button" class="g-dot" data-slide-to="6" aria-label="تصویر ۷"></button>
+      </div>
+    </section>
+
+    <!-- 7. DUAL-EMBLEM HONORS — SADDLE-STITCHED EMERALD CALFSKIN PRESENTATION CASE -->
+    <div class="sec-label stagger" style="--d: 410ms">
+      <span class="sec-label-pill">اصالت دوخت و افتخارات</span>
+    </div>
+
+    <section class="details-box leather-panel grain-stitch oak-cap stagger" style="--d: 460ms" aria-label="افتخارات و گواهینامه‌های چرم شمال">
+      <span class="rivet panel-rivet tr"></span>
+      <span class="rivet panel-rivet tl"></span>
+      <span class="rivet panel-rivet br"></span>
+      <span class="rivet panel-rivet bl"></span>
+
+      <div class="honors-wrap">
+        <button type="button" class="honor-btn touch-fx ripple-btn" data-open-seal="unesco">
+          <span class="honor-btn-right">
+            <span class="honor-badge-ico">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9.5 12 4l9 5.5Z"/><path d="M5 10v7M9.5 10v7M14.5 10v7M19 10v7"/><path d="M3 17.5h18M2 20.5h20"/></svg>
+            </span>
+            <span>دارنده مهر اصالت صنایع دستی یونسکو</span>
+          </span>
+          <span class="honor-open-pill">
+            <span>نشان طلایی</span>
+            <svg width="12" height="12" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l2.4 7.2L22 12l-7.6 2.8L12 22l-2.4-7.2L2 12l7.6-2.8z"/></svg>
+          </span>
+        </button>
+
+        <button type="button" class="honor-btn touch-fx ripple-btn" data-open-seal="national">
+          <span class="honor-btn-right">
+            <span class="honor-badge-ico">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="6" width="12" height="12" rx="1.5"/><rect x="6" y="6" width="12" height="12" rx="1.5" transform="rotate(45 12 12)"/><circle cx="12" cy="12" r="2.6"/></svg>
+            </span>
+            <span>دارنده گواهینامه ملی مرغوبیت و برتری صنایع دستی</span>
+          </span>
+          <span class="honor-open-pill">
+            <span>نشان شمسه</span>
+            <svg width="12" height="12" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l2.4 7.2L22 12l-7.6 2.8L12 22l-2.4-7.2L2 12l7.6-2.8z"/></svg>
+          </span>
+        </button>
+      </div>
+
+      <div class="license-note">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#FCE4AE" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></svg>
+        <span>دارای مجوز رسمی تولید از سازمان میراث فرهنگی و صنایع دستی</span>
+      </div>
+    </section>
+
+    <footer class="mini-footer stagger" style="--d: 510ms">
+      <span class="footer-pill">شرکت صنایع دستدوز چرم شمال ایرانیان • <span class="ltr">Charmshomal.ir</span></span>
+    </footer>
+  </main>
+
+  <!-- 8. LIGHTBOX ZOOM VIEWER FOR REAL GALLERY PHOTOS -->
+  <div class="lightbox-backdrop" id="galleryLightbox" role="dialog" aria-modal="true" aria-hidden="true">
+    <div class="lightbox-top">
+      <span id="lbCounter">۱ از ۷</span>
+      <button type="button" class="seal-close touch-fx" id="lbClose" aria-label="بستن تصویر">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M18 6 6 18M6 6l12 12"/></svg>
+      </button>
+    </div>
+    <div class="lightbox-img-wrap">
+      <img src="assets/images/gallery-1.jpg" alt="تصویر بزرگ‌شده محصول چرم شمال" id="lbImg" />
+    </div>
+    <p class="lightbox-caption" id="lbCaption"></p>
+    <div class="lightbox-controls">
+      <button type="button" class="lb-btn touch-fx" id="lbPrev">
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"><path d="m9 18 6-6-6-6"/></svg>
+        <span>قبلی</span>
+      </button>
+      <button type="button" class="lb-btn touch-fx" id="lbNext">
+        <span>بعدی</span>
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"><path d="m15 18-6-6 6-6"/></svg>
+      </button>
+    </div>
+  </div>
+
+  <!-- 9. DUAL-EMBLEM 3D COINS MODAL (Emerald Ostrich Leather Presentation Case) -->
+  <div class="seal-backdrop" id="sealModal" role="dialog" aria-modal="true" aria-labelledby="sealTitle" aria-hidden="true">
+    <div class="seal-modal-wrap">
+      <div class="seal-card oak-cap">
+        <div class="seal-top-bar">
+          <div class="seal-tabs" role="tablist">
+            <button type="button" class="seal-tab active" data-seal-tab="unesco">مهر یونسکو</button>
+            <button type="button" class="seal-tab" data-seal-tab="national">گواهینامه ملی</button>
+          </div>
+          <button type="button" class="seal-close touch-fx" id="sealClose" aria-label="بستن">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M18 6 6 18M6 6l12 12"/></svg>
+          </button>
+        </div>
+
+        <div class="medallion-stage">
+          <div class="coin-rotator" id="coinRotator">
+            <div class="coin-face coin-unesco">
+              <div class="coin-foil"></div>
+              <svg class="coin-svg" viewBox="0 0 160 160" fill="none" aria-hidden="true">
+                <circle cx="80" cy="80" r="74" stroke="currentColor" stroke-width="1.5" stroke-dasharray="3 3" opacity="0.5"/>
+                <circle cx="80" cy="80" r="67" stroke="currentColor" stroke-width="2" opacity="0.85"/>
+                <circle cx="80" cy="80" r="60" stroke="currentColor" stroke-width="0.9" opacity="0.45"/>
+                <path d="M38 112 C22 92 24 58 46 38" stroke="currentColor" stroke-width="2" stroke-linecap="round" opacity="0.72"/>
+                <path d="M122 112 C138 92 136 58 114 38" stroke="currentColor" stroke-width="2" stroke-linecap="round" opacity="0.72"/>
+                <g fill="currentColor" opacity="0.65">
+                  <ellipse cx="30" cy="84" rx="5" ry="2.4" transform="rotate(-35 30 84)"/>
+                  <ellipse cx="32" cy="64" rx="5" ry="2.4" transform="rotate(-15 32 64)"/>
+                  <ellipse cx="40" cy="47" rx="5" ry="2.4" transform="rotate(15 40 47)"/>
+                  <ellipse cx="130" cy="84" rx="5" ry="2.4" transform="rotate(35 130 84)"/>
+                  <ellipse cx="128" cy="64" rx="5" ry="2.4" transform="rotate(15 128 64)"/>
+                  <ellipse cx="120" cy="47" rx="5" ry="2.4" transform="rotate(-15 120 47)"/>
+                </g>
+                <path d="M48 61 L80 43 L112 61 Z" fill="currentColor" opacity="0.88"/>
+                <rect x="49" y="63" width="62" height="3.2" rx="1" fill="currentColor" opacity="0.88"/>
+                <g fill="currentColor" opacity="0.88">
+                  <rect x="54" y="69" width="5.5" height="27" rx="1.2"/>
+                  <rect x="67.5" y="69" width="5.5" height="27" rx="1.2"/>
+                  <rect x="87" y="69" width="5.5" height="27" rx="1.2"/>
+                  <rect x="100.5" y="69" width="5.5" height="27" rx="1.2"/>
+                </g>
+                <rect x="47" y="98" width="66" height="4" rx="1.2" fill="currentColor" opacity="0.9"/>
+                <rect x="43" y="104" width="74" height="3.5" rx="1.2" fill="currentColor" opacity="0.78"/>
+                <text x="80" y="124" text-anchor="middle" fill="currentColor" font-size="10.5" font-weight="800" font-family="DoranDisplay, IRANYekanX, sans-serif">مهر اصالت یونسکو</text>
+              </svg>
+            </div>
+
+            <div class="coin-face coin-national">
+              <div class="coin-foil"></div>
+              <svg class="coin-svg" viewBox="0 0 160 160" fill="none" aria-hidden="true">
+                <circle cx="80" cy="80" r="74" stroke="currentColor" stroke-width="1.8" opacity="0.65"/>
+                <circle cx="80" cy="80" r="68" stroke="currentColor" stroke-width="1.2" stroke-dasharray="2 3" opacity="0.72"/>
+                <g transform="translate(80 73)" stroke="currentColor" stroke-width="1.8" fill="currentColor" fill-opacity="0.14">
+                  <rect x="-28" y="-28" width="56" height="56" rx="4"/>
+                  <rect x="-28" y="-28" width="56" height="56" rx="4" transform="rotate(45)"/>
+                  <circle cx="0" cy="0" r="20" fill="currentColor" fill-opacity="0.22"/>
+                  <circle cx="0" cy="0" r="11" fill="none" stroke-dasharray="2.5 2.5"/>
+                  <circle cx="0" cy="0" r="4" fill="currentColor"/>
+                </g>
+                <text x="80" y="127" text-anchor="middle" fill="currentColor" font-size="10.2" font-weight="800" font-family="DoranDisplay, IRANYekanX, sans-serif">گواهینامه ملی برتری</text>
+              </svg>
+            </div>
+          </div>
+          <span class="drag-hint">با انگشت روی سکه بکشید تا زاویه آن بچرخد</span>
+        </div>
+
+        <div class="seal-copy" id="sealCopy">
+          <span class="seal-en ltr" id="sealEn">UNESCO SEAL OF EXCELLENCE</span>
+          <h2 class="seal-title" id="sealTitle">دارنده مهر اصالت صنایع دستی یونسکو</h2>
+          <p class="seal-desc" id="sealDesc">
+            نشان بین‌المللی اصالت، خلاقیت و کیفیت ممتاز در تولید آثار چرم دست‌دوز؛ اعطاشده به شرکت صنایع دستدوز چرم شمال ایرانیان بر پایه استانداردهای جهانی یونسکو.
+          </p>
+        </div>
+
+        <div class="seal-stamp">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></svg>
+          <span>دارای مجوز رسمی از سازمان میراث فرهنگی و صنایع دستی</span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="assets/js/common.js?v=12"></script>
+</body>
+</html>

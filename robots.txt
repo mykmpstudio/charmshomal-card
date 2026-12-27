@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://charmshomal.ir/sitemap.xml
